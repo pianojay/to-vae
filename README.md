@@ -6,11 +6,16 @@ A research archive from the **2024 Summer/Fall KAIST Undergraduate Research
 Program (URP)**, by **Jaeuk Kim**, Department of Mechanical Engineering.
 Advisor: **Ikjin Lee**. Teaching assistant: **Jihwan Park**.
 
-The project explored whether previously optimized structures could help predict
-new designs without repeating the full optimization process. A variational
-autoencoder (VAE) compresses structural designs into short numerical vectors;
-nearest-neighbor interpolation combines these representations for a new set of
-loading and material conditions.
+The project asked whether experience from solved topology-optimization problems
+could make related new problems easier. The original idea combined a variational
+autoencoder (VAE), which compresses structures into latent vectors, with a
+reinforcement-learning policy that would navigate that representation.
+
+That policy remained unfinished. The work narrowed to interpolating between
+known designs' latent vectors and decoding candidates for new loading and
+material conditions. The final study compared their structural compliance with
+SIMP reference designs. The [project history](docs/PROJECT_HISTORY.md) explains
+the ambition, difficulties, and computational critique that shaped this change.
 
 This repository brings the original code and saved results together with readable
 summaries of the project's reports and research notes. It preserves the completed
@@ -19,16 +24,16 @@ execution and scientific results have not been revalidated during archiving.**
 
 ## Start here
 
-1. Read the [final-study summary](research/final-study.md) for the problem,
+1. Read the [project history](docs/PROJECT_HISTORY.md) for the motivation and
+   progression from VAE + RL to the smaller interpolation study.
+2. Read the [final-study summary](research/final-study.md) for the problem,
    method, settings, and reported findings.
-2. Read the [project history](docs/PROJECT_HISTORY.md) to understand the shift
-   from reinforcement-learning prototypes to the final interpolation study.
 3. Use the [file guide](docs/FILE_GUIDE.md) to connect the explanations to
    notebooks, datasets, models, and results.
 4. Browse the [main notebook](notebooks/final_interpolation/topo_VAE_interpolation.ipynb)
    and its preserved outputs for the implementation record.
 
-## The idea
+## The final study
 
 **Topology optimization** finds a distribution of material that performs well
 under specified loads and supports. Here, a numerical method called **SIMP**

@@ -67,6 +67,11 @@ topology papers, World Models, intrinsic-motivation and topology RL work,
 Sigmund-related reading, algorithm surveys, a possible 3D route, and multifidelity
 surrogate-model papers.
 
+The researcher confirmed that this list is in his exact encounter order
+([R03](../research/SOURCES.md#r03)). All twelve titles also have digital PDFs in
+the external collection; their first-page identities, sizes, and hashes were
+rechecked on December 3, 2026 ([V01](../research/SOURCES.md#v01)).
+
 This supplements the digital inventory; it is not an exhaustive physical-library
 catalogue or evidence that every printed method was implemented. The comments
 were made during the 2026 review, rather than recovered as dated 2024 annotations.

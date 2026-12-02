@@ -1,17 +1,16 @@
 # Research summaries
 
-These Markdown documents consolidate the relevant context from the owner's URP
-records. They are editorial summaries, not replacements for the historical code
-or claims of newly reproduced findings. Understanding them requires no access
-to the original external folder.
+These documents explain the project using the original URP records, dated
+researcher recollections, and static inspection of the preserved code. The
+[project history](../docs/PROJECT_HISTORY.md) is the narrative starting point.
+Understanding the archive requires no access to the original external folder.
 
 - [Final study](final-study.md): problem, method, settings, and reported findings.
-- [Reading influences](READING_INFLUENCES.md): documented links from papers and
-  discussions to decisions, the December 2026 review of twelve printed papers,
-  laboratory context, recollections of dimension/β/interpolation choices with
-  implementation checks, and remaining historical questions.
+- [Reading influences](READING_INFLUENCES.md): twelve papers in encounter order,
+  their remembered roles, and connections documented in the original notes.
 - [Development notes](development-notes.md): proposal, dataset generation, VAE
-  reconstruction, RL prototype, and shift toward interpolation.
+  reconstruction, RL prototype, interpolation, and parameter choices with
+  implementation checks.
 - [Workshop abstract summary](abstract-summary.md): a short account of the final
   project and its stated conclusions.
 - [Source catalogue](SOURCES.md): source titles, locations within the original

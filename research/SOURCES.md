@@ -193,3 +193,40 @@ VAE class, early/September/final notebooks, and [S07](#s07). That inspection fou
 the β argument discrepancy and identified the actual input/output dimensions.
 No research code was executed or modified, and no model or pickle was loaded.
 This conversational source has no document-byte hash.
+
+## R03
+
+**Source:** Researcher's expanded retrospective account and subsequent
+clarification in the archive-review conversation on **December 3, 2026**
+(Asia/Seoul).
+
+The researcher explained the overarching aim of reusing solved problems, the
+original VAE + RL pitch, and the narrowing to latent interpolation. He described
+reward-design difficulty, limited RL experience, unfamiliarity with ChatGPT,
+discouragement from the ANN survey's computational critique, and his experience
+of an advising mismatch. He confirmed that the twelve papers in R01 were listed
+in exact encounter order. This establishes relative order, not encounter dates
+or a dated sequence of methodological decisions.
+
+The [project history](../docs/PROJECT_HISTORY.md) incorporates this account.
+Personal experiences and impressions are attributed to the researcher; the
+original proposal, notes, and artifacts remain separate evidence of the work.
+No contemporary memo or new document bytes were supplied.
+
+## V01
+
+**Check:** Saved digital papers rechecked on **December 3, 2026**.
+
+All twelve titles reported in R01 were matched to PDF members of the original
+`Desktop.zip`. The check read PDF headers and first-page text, and compared
+byte counts and SHA-256 hashes with the existing
+[paper inventory](../references/paper-inventory.tsv). The 88-line paper has two
+byte-identical inventoried copies, both checked. Some saved papers are preprints
+or copies with a repository cover page; this is not a publisher-edition audit.
+
+The saved *Robust Topology Optimization Using Variational Autoencoders* PDF lists
+NVIDIA as an affiliation. Both the 88-line paper and the ANN review list Ole
+Sigmund as a coauthor. These checks verify factual associations separately from
+the researcher's remembered impressions and influences. Physical printouts and
+original handwritten annotations were not inspected, and PDFs were not imported
+into the public repository.
