@@ -161,6 +161,75 @@ therefore uses the researcher's description of its design-optimization focus.
 Here, established or traditional methods describe the research context; the
 archive does not characterize surrogate modeling as obsolete.
 
+## Researcher recollection: latent dimensions, β, and interpolation
+
+In a further account on **December 3, 2026**, the researcher explained the
+reasoning he remembers behind these choices. He was unsure whether he had
+recorded it during the project. The recollection below is paired with a static
+inspection of the preserved code and notes; it is not a reconstructed training
+history. Source: [researcher account R02](SOURCES.md#r02).
+
+### Latent dimension and the MNIST reference
+
+The researcher describes **16 as an arbitrary, exploratory capacity choice**:
+more coordinates seemed to offer more room to retain information. He remembers
+thinking that two dimensions might suffice for the two initial loading
+parameters, and tentatively connects that starting point to an MNIST VAE example.
+This explains his motivation rather than establishing a theoretical minimum
+latent dimension or an experimentally optimal value.
+
+The preserved [MNIST reference](../references/code/pytorch-mnist-VAE.ipynb) uses
+two latent dimensions. Its VAE class matches [the project class](../code/VAE.py)
+structurally after substituting the topology image's 2048-pixel reshape for
+MNIST's 784-pixel reshape. The early topology notebook uses two dimensions, the
+[September notebook](../notebooks/earlier_vae/topo_VAE_0925.ipynb) uses ten, and
+the final notebook uses sixteen. This supports the implementation connection
+and exploratory increases in capacity, without establishing the exact upstream
+tutorial or all intermediate experiments.
+
+### Intended role of β and the saved-code discrepancy
+
+The researcher does not remember why he selected a particular β value. He
+remembers wanting a latent representation in which interpolation made sense,
+with straighter trajectories preferable to strongly curved ones. This is the
+remembered aim. In the implementation, β weights KL regularization relative to
+reconstruction loss; there is no explicit trajectory-curvature penalty.
+
+The [final notebook](../notebooks/final_interpolation/topo_VAE_interpolation.ipynb)
+sets `beta = 0.5`, but defines `loss_function(..., beta=1.0)`. Both training and
+testing call that function without passing β. **As saved, those calls therefore
+use β=1.0**, independently of the global value. The notebook discusses options
+1 and 0.5 and contains β=0.5-labelled artifacts, but its nonsequential execution
+counts and saved source do not establish which loss produced each checkpoint.
+No checkpoint was loaded and no training was rerun during this inspection.
+
+### From a curve to multi-variable interpolation
+
+The researcher recalls moving from thinking about a one-variable latent curve
+to a two-variable surface, considering bilinear interpolation in retrospect,
+and settling on k-NN while working with a higher-dimensional latent space. He
+offers this as an uncertain recollection of his reasoning, not a dated account
+of the exact decision sequence.
+
+The September notebook supplies a concrete precursor: it uses
+`make_interp_spline(c_index, coords)` to map one position index to a ten-dimensional
+latent vector, then decodes and evaluates predictions. The final notebook maps
+**three condition variables**—load position, angle, and volume fraction—to
+sixteen latent coordinates. Its k-NN search operates in normalized condition
+space and averages the corresponding latent vectors. The final samples are
+scattered draws rather than a rectangular parameter grid.
+
+No bilinear implementation was found in the retained notebooks. However, the
+[later notes](SOURCES.md#s07) list multivariate/tensor-product splines and
+piecewise-linear methods, and the final notebook contains a Gaussian-process
+alternative. Thus, the evidence supports an implemented move from one-variable
+splines to multi-variable local interpolation. Sixteen output coordinates did
+not itself require k-NN: the earlier spline already had vector-valued outputs.
+Likewise, two varying inputs can describe a curved surface rather than a flat
+plane, and bilinear interpolation is one grid-based option, not a requirement
+for every two-input mapping. The contemporary notes and report emphasize local
+relationships and computational cost as reasons for k-NN.
+
 ## Recorded reading with thinner decision evidence
 
 The final report cites foundational VAE, β-VAE, SIMP, and topology-optimization
@@ -170,22 +239,24 @@ and multifidelity papers. These are recorded in the
 the remembered roles of several. Where neither contemporary notes nor a labeled
 recollection connect a paper to a particular choice, its causal role remains open.
 
-For example, the final study's 16-dimensional latent space and β-labeled model
-snapshots document settings, but do not explain why those values were selected.
-A β-VAE citation alone cannot supply that missing explanation.
+The account above now explains the remembered motivation for sixteen latent
+dimensions. The particular β choice and training provenance remain uncertain;
+a β-VAE citation or checkpoint filename alone cannot resolve them.
 
 ## Remaining historical questions after the physical-paper review
 
-The December 3 review supplied paper-specific influences and confirmed twelve
-printouts. It did not resolve the following gaps in the historical account.
-These are not proposed research work:
+The December 3 accounts supplied paper-specific influences, confirmed twelve
+printouts, and clarified exploratory parameter and interpolation choices. The
+researcher does not consider dating the RL pivot important; its precise date
+remains unspecified and is not an outstanding archive task. The remaining gaps
+below can stay unresolved if no further evidence is available. These are not
+proposed research work:
 
 | Question | What is already recorded | What a physical note or recollection could add |
 | --- | --- | --- |
-| When was the move away from RL made? | The researcher has clarified the reason: his understanding of RL was not yet sufficient to carry the approach through | A dated note locating the decision in the project timeline |
 | Which readings most directly changed the later method? | The December account identifies latent crossover as a comparison and the multifidelity papers as surrogate-model reading; later notes discuss GP/BO and alternative interpolators | Any further recollection or dated annotation linking a particular reading to the final k-NN decision |
-| Why choose latent dimension 16 and the β settings? | Final settings and named model snapshots | The original tradeoff, trial comparison, or recommendation behind those choices |
-| What supplied implementation details? | The December account identifies the elementally discretized RL paper as a relevant implementation; conceptual references and solver credits are preserved | Which tutorials, repositories, or paper algorithms supplied specific model/PPO details, and whether code was reused |
+| Which β was used for each saved run, and why? | The researcher does not recall the selection; the saved training calls default to 1.0 despite the global 0.5 setting | Any original run record that identifies the effective loss and checkpoint provenance |
+| What supplied implementation details? | The retained MNIST example structurally matches the VAE class; the elementally discretized RL paper is identified as relevant | The original tutorial/repository attribution and specific PPO implementation sources, if recoverable |
 
 When additional material is available, record **the source, its date if known,
 the idea taken from it, the resulting decision, and the affected experiment**.

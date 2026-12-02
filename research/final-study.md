@@ -48,6 +48,15 @@ density filtering. The VAE implementation uses separate mean/log-variance heads,
 ReLU hidden activations, and a sigmoid decoder output. Model snapshots include
 a β=0.5 label, but filenames do not identify every setting of every saved run.
 
+A subsequent static inspection found that the final notebook sets a global
+`beta = 0.5` but defines `loss_function(..., beta=1.0)` and omits that argument
+in training and testing calls. Those calls use **β=1.0 as saved**. This
+discrepancy prevents treating a β=0.5 filename as verified training provenance;
+the checkpoint's actual training history remains unresolved. The researcher's
+[December 2026 recollection](READING_INFLUENCES.md#researcher-recollection-latent-dimensions-β-and-interpolation)
+explains the exploratory choice of sixteen latent dimensions and intended role
+of regularization, separately from the reported settings above.
+
 ## Procedure
 
 1. **Create reference designs.** Sample problem conditions and use SIMP to obtain

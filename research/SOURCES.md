@@ -174,3 +174,22 @@ For present-day naming context only, the [laboratory website](https://idol.kaist
 was checked on December 3, 2026. It identifies the AI-based Design Optimization
 Laboratory (AIDOL) and retains an Innovative Design Optimization Laboratory footer;
 it does not date a rebranding or establish the name used during the project.
+
+## R02
+
+**Source:** Further researcher recollection supplied in the archive-review
+conversation on **December 3, 2026** (Asia/Seoul), followed by a requested static
+audit before incorporation into the documentation.
+
+The researcher described sixteen latent dimensions as an arbitrary capacity
+choice, tentatively recalled an MNIST VAE starting point, explained the intended
+interpolation role of β while not recalling its selection, and recalled reasoning
+about curves, surfaces, and the eventual k-NN method. He also stated that locating
+the precise RL pivot date was unimportant. No contemporary memo was supplied.
+
+[Reading influences](READING_INFLUENCES.md#researcher-recollection-latent-dimensions-β-and-interpolation)
+distinguishes these recollections from inspection of the retained MNIST reference,
+VAE class, early/September/final notebooks, and [S07](#s07). That inspection found
+the β argument discrepancy and identified the actual input/output dimensions.
+No research code was executed or modified, and no model or pickle was loaded.
+This conversational source has no document-byte hash.
