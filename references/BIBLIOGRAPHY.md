@@ -57,6 +57,20 @@ These are supporting reading, not claims that every paper's method was implement
 or used in the final study. The [development notes](../research/development-notes.md)
 explain the transition from RL to interpolation.
 
+## Printed collection reviewed by the researcher
+
+On December 3, 2026, the researcher reported finding **twelve printed papers**
+and described their remembered roles. The complete title-by-title account is in
+[Reading influences](../research/READING_INFLUENCES.md#researcher-recollection-reviewing-the-printed-papers),
+with provenance recorded as [R01](../research/SOURCES.md#r01). It includes the VAE
+topology papers, World Models, intrinsic-motivation and topology RL work,
+Sigmund-related reading, algorithm surveys, a possible 3D route, and multifidelity
+surrogate-model papers.
+
+This supplements the digital inventory; it is not an exhaustive physical-library
+catalogue or evidence that every printed method was implemented. The comments
+were made during the 2026 review, rather than recovered as dated 2024 annotations.
+
 ## Where the digital material was found
 
 The original collection is `/mnt/DD/24-2 Bellis/URP/`, chiefly `Desktop.zip`.

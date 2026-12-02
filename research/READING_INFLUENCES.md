@@ -1,6 +1,7 @@
 # How the reading shaped the research
 
-This record connects reading to decisions documented in the research notes.
+This record connects reading to decisions documented in the research notes and
+to separately dated recollections from the researcher.
 A paper's presence in the collection or final bibliography does not by itself
 show that it caused a decision. The links below distinguish documented uses,
 comparisons, and questions the available records do not answer.
@@ -112,28 +113,79 @@ weekly notes, which document the incomplete prototype. It does not establish a
 precise date for the decision or an experimental assessment of the approach's
 feasibility.
 
+## Researcher recollection: reviewing the printed papers
+
+On **December 3, 2026**, the researcher reported finding the following printed
+papers in his cabinet and supplied short comments while reviewing them. This
+confirms a physical reading collection and adds his remembered reasons for its
+contents. These are **comments made in 2026**, not transcriptions of annotations
+dated during the 2024 project. The printouts and any original annotations have
+not been independently inspected for this archive. Titles below are normalized
+for readability. Source: [researcher account R01](SOURCES.md#r01).
+
+| Printed paper | Researcher's recalled connection to the project |
+| --- | --- |
+| *An Indirect Design Representation for Topology Optimization Using Variational Autoencoder and Style Transfer* | Made the research idea seem plausible by showing a VAE-based design representation. |
+| *Robust Topology Optimization Using Variational Autoencoders* | Also made the idea seem plausible; the researcher additionally remembers the NVIDIA name as a notable association. This is a recollection, not an independently checked affiliation claim. |
+| *Latent Crossover for Data-Driven Multifidelity Topology Design* | Remembered as an evolutionary-algorithm method, similar in its use of vector representations. This identifies a conceptual comparison, without establishing that its evolutionary procedure was adopted. |
+| *Efficient Topology Optimization in MATLAB Using 88 Lines of Code* | Associated with Ole Sigmund, whom the researcher regarded as a leading authority in topology optimization. |
+| *On the Use of Artificial Neural Networks in Topology Optimisation* | Also associated with Ole Sigmund; the researcher remembers a strongly critical stance toward data-driven optimization. This records his impression of the reading, not a quotation or a claim about Sigmund's personal attitude toward all such methods. |
+| *Open-Source Codes of Topology Optimization: A Summary for Beginners to Start Their Research* | Served as a compilation of topology-optimization algorithms, including SIMP. |
+| *World Models* | Inspired combining a VAE latent space with an RL optimization method. This personal account complements the explicit reference in the original direction slides. |
+| *Variational State Encoding As Intrinsic Motivation In Reinforcement Learning* | Remembered for the idea of making proactive decisions without an immediate reward. This describes the idea the researcher took from the paper, not a claim that the project implemented intrinsic motivation. |
+| *A 55-Line Code for Large-Scale Parallel Topology Optimization in 2D and 3D* | Considered a possible route for extending the research to 3D; this was an avenue considered, not a completed extension. |
+| *Deep Reinforcement Learning for Engineering Design through Topology Optimization of Elementally Discretized Design Domains* | Regarded as a relevant implementation for the VAE + RL optimization idea. The account does not identify exact reused code or PPO implementation details. |
+| *Multi-Fidelity Cost-Aware Bayesian Optimization* | Read as a design-optimization methodology using surrogate models to reduce reliance on costly function evaluations. |
+| *Characterising Harmful Data Sources When Constructing Multi-Fidelity Surrogate Models* | Read for design optimization and problems associated with surrogate models. |
+
+Taken together, the comments clarify several different roles: the VAE topology
+papers supported the idea's plausibility; World Models supplied inspiration
+for latent-space control; other papers offered implementation references,
+alternative methods, critical perspectives, or possible extensions. These roles
+do not establish one paper as the cause of the final k-NN method.
+
+### Design-optimization laboratory context
+
+The researcher explains that the laboratory where he worked focused on
+**Design Optimization**. In his account, that setting helps explain why the
+collection includes established topology-optimization methods, Sigmund-related
+work, and surrogate-model literature alongside VAE and RL papers. This is his
+explanation of the collection's context, not a claim that the laboratory assigned
+each paper or selected each method.
+
+The [laboratory website](https://idol.kaist.ac.kr/), checked December 3, 2026,
+currently calls it the **AI-based Design Optimization Laboratory (AIDOL)**;
+its footer retains **Innovative Design Optimization Laboratory**. That current
+page does not establish when any name change occurred. The historical account
+therefore uses the researcher's description of its design-optimization focus.
+Here, established or traditional methods describe the research context; the
+archive does not characterize surrogate modeling as obsolete.
+
 ## Recorded reading with thinner decision evidence
 
 The final report cites foundational VAE, β-VAE, SIMP, and topology-optimization
 literature. The saved collection also contains broader RL, representation-learning,
-and multifidelity papers. These are recorded as reading/background in the
-[bibliography](../references/BIBLIOGRAPHY.md). Without a note connecting a paper
-to a particular choice, this archive does not assign it a causal role.
+and multifidelity papers. These are recorded in the
+[bibliography](../references/BIBLIOGRAPHY.md); the December account above clarifies
+the remembered roles of several. Where neither contemporary notes nor a labeled
+recollection connect a paper to a particular choice, its causal role remains open.
 
 For example, the final study's 16-dimensional latent space and β-labeled model
 snapshots document settings, but do not explain why those values were selected.
 A β-VAE citation alone cannot supply that missing explanation.
 
-## Focused questions for the physical records
+## Remaining historical questions after the physical-paper review
 
-These are gaps in the historical account, not proposed research work:
+The December 3 review supplied paper-specific influences and confirmed twelve
+printouts. It did not resolve the following gaps in the historical account.
+These are not proposed research work:
 
 | Question | What is already recorded | What a physical note or recollection could add |
 | --- | --- | --- |
 | When was the move away from RL made? | The researcher has clarified the reason: his understanding of RL was not yet sufficient to carry the approach through | A dated note locating the decision in the project timeline |
-| Which readings most directly changed the later method? | Discussion of latent crossover, latent optimization, GP/BO, and alternative interpolators | Paper-specific annotations distinguishing an adopted idea from a comparison or rejected idea |
+| Which readings most directly changed the later method? | The December account identifies latent crossover as a comparison and the multifidelity papers as surrogate-model reading; later notes discuss GP/BO and alternative interpolators | Any further recollection or dated annotation linking a particular reading to the final k-NN decision |
 | Why choose latent dimension 16 and the β settings? | Final settings and named model snapshots | The original tradeoff, trial comparison, or recommendation behind those choices |
-| What supplied implementation details? | Named conceptual references and preserved solver credits | Which tutorials, repositories, or paper algorithms supplied specific model/PPO details |
+| What supplied implementation details? | The December account identifies the elementally discretized RL paper as a relevant implementation; conceptual references and solver credits are preserved | Which tutorials, repositories, or paper algorithms supplied specific model/PPO details, and whether code was reused |
 
 When additional material is available, record **the source, its date if known,
 the idea taken from it, the resulting decision, and the affected experiment**.

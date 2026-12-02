@@ -15,8 +15,9 @@ labels in historical document headers.
 
 The final report ([S16](#s16)) is primary for the completed study. Earlier drafts
 and weekly notes explain its development; a recorded plan is not treated as a
-completed result. All summaries were prepared during archive organization in
-November 2026, not during the original study.
+completed result. Summaries were first prepared during archive organization in
+November 2026 and subsequently supplemented with dated researcher accounts,
+not during the original study.
 
 ## S01
 
@@ -153,3 +154,23 @@ Submitted final-report PDF; primary source for the final study and reported find
 Submitted research-note PDF, largely image-based; individual readable notes supply the detailed account.
 
 **SHA-256:** `12dcfcbed2009932635b67b3983e547fc3a6ecbf887a4654dc34e9fac1803a9f`
+
+## R01
+
+**Source:** Researcher's account supplied in the archive-review conversation on
+**December 3, 2026** (Asia/Seoul).
+
+The researcher reported finding twelve printed papers in his cabinet and supplied
+short comments on their remembered roles. He also explained the design-optimization
+focus of the laboratory where he worked. The account is summarized in
+[Reading influences](READING_INFLUENCES.md#researcher-recollection-reviewing-the-printed-papers).
+
+This is retrospective testimony, not a newly inspected 2024 research note or a
+transcription of original paper annotations. No scans, original annotation dates,
+or document bytes were supplied, so no document hash is assigned. The digital
+[paper inventory](../references/paper-inventory.tsv) remains a separate record.
+
+For present-day naming context only, the [laboratory website](https://idol.kaist.ac.kr/)
+was checked on December 3, 2026. It identifies the AI-based Design Optimization
+Laboratory (AIDOL) and retains an Innovative Design Optimization Laboratory footer;
+it does not date a rebranding or establish the name used during the project.
